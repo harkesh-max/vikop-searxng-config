@@ -1,4 +1,8 @@
-use_default_settings: true
+use_default_settings:
+  engines:
+    remove:
+      - duckduckgo
+      - google cse
 
 search:
   formats:
@@ -6,5 +10,15 @@ search:
     - json
 
 server:
-  secret_key: "vikop-change-this-to-a-long-random-secret-2026"
+  secret_key: "YOUR_EXISTING_SECRET_KEY"
   limiter: false
+
+engines:
+  - name: bing
+    disabled: false
+
+  - name: brave
+    disabled: false
+
+  - name: qwant
+    disabled: false
