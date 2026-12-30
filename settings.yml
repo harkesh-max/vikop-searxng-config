@@ -6,4 +6,5 @@ search:
     - json
 
 server:
+  secret_key: "vikop-change-this-to-a-long-random-secret-2026"
   limiter: false
